@@ -20,7 +20,7 @@ jobs:
     environment: production
     steps:
       - name: Checkout repository code
-        uses: actions/checkout@v6
+        uses: actions/checkout@v7
 
       - name: Extract image metadata
         id: meta
